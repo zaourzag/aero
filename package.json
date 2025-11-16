@@ -27,7 +27,7 @@
     "superagent": "^5.0.9"
   },
   "devDependencies": {
-    "eslint": "^5.16.0",
+    "eslint": "^9.39.1",
     "eslint-config-aero": "aerodiscord/eslint-config-aero"
   }
 }
